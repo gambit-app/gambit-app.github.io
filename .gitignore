@@ -1,0 +1,4 @@
+.superpowers/
+releases/
+__pycache__/
+.pytest_cache/
